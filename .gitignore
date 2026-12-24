@@ -1,0 +1,26 @@
+# Environment variables (NEVER commit your PostgreSQL password)
+.env
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Phase 2 exported charts or temporary test outputs (optional)
+*.png
+*.pdf
