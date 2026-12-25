@@ -8,7 +8,7 @@ load_dotenv()
 def get_connection():
     """Return a PostgreSQL connection using RealDictCursor."""
 
-    password = password
+    password = os.getenv("DB_PASSWORD")
     if not password:
         raise ValueError("DB_PASSWORD environment variable not set")
 
