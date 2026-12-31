@@ -156,7 +156,7 @@ def get_transactions(
 
     query += "ORDER BY t.transaction_date DESC, t.transaction_id DESC;"
 
-    conn= get_connection
+    conn= get_connection()
     try:
         with conn.cursor() as cur:
             cur.execute(query, tuple(params))
