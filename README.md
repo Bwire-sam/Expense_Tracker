@@ -1,13 +1,19 @@
 # Expense Tracker Desktop App
 
-A native desktop application for tracking, analyzing, and managing personal expenses, built with **Python**, **PySide6**, and **PostgreSQL**.
+A minimalist desktop application for tracking and managing personal expenses, built with **Python**, **PySide6**, and **PostgreSQL**.
 
-## ✨ Features
+## ✨ Current Features (v1)
+- **Minimalist UI:** Clean, distraction-free interface with seamless **Light and Dark mode** switching (`ui/`).
 - **User Authentication:** Secure login and user management (`auth.py`).
-- **Expense Tracking:** Log, categorize, and manage daily transactions.
-- **Spending Analytics:** Insights and summaries of your expense habits (`analytics.py`).
-- **Light & Dark Mode:** Seamless theme switching for comfortable viewing (`ui/`).
+- **Expense Tracking:** Log and organize daily transactions (`models.py`).
+- **Spending Summaries:** Basic expense summaries (`analytics.py`).
 - **PostgreSQL Storage:** Reliable relational database backend (`schema.sql`, `database.py`).
+
+## 🗺️ Roadmap (In Progress)
+- [ ] **Charts & Graphs:** Visual spending breakdowns using NumPy, Pandas, and Matplotlib.
+- [ ] **Edit Transactions:** Modify existing expense entries directly from the UI.
+- [ ] **Search & Date Filters:** Filter expenses by keyword, category, or custom date range.
+- [ ] **Data Export:** Export transaction history to Excel (`.xlsx`) and PDF reports.
 
 ## 🛠️ Tech Stack
 - **Language:** Python
@@ -17,8 +23,8 @@ A native desktop application for tracking, analyzing, and managing personal expe
 ## 📂 Project Structure
 ```text
 Expense_Tracker/
-├── ui/             # UI components and Light/Dark mode themes
-├── analytics.py    # Expense summaries and data analysis
+├── ui/             # Minimalist UI components and Light/Dark mode themes
+├── analytics.py    # Expense summaries
 ├── auth.py         # User authentication logic
 ├── database.py     # PostgreSQL connection handling
 ├── main.py         # Application entry point
